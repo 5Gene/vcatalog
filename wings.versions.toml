@@ -33,12 +33,12 @@ gene-retrofit-ksp-anno = "25.11.29"
 gene-replace = "0.8"
 
 # --- AndroidX KTX ---
-ktx-activity = "1.13.0"
-ktx-core = "1.19.1"
+ktx-activity = "1.13.1"
+ktx-core = "1.20.0"
 ktx-collection = "1.7.0"
 ktx-preference = "1.2.1"
 ktx-dynamicanimation = "1.1.0"
-ktx-fragment = "1.9.1"
+ktx-fragment = "1.9.2"
 ktx-palette = "1.1.0"
 ktx-transition = "1.7.2"
 ktx-work-runtime = "2.12.0"
@@ -73,7 +73,7 @@ androidx-paging = "3.5.3"
 # https://mvnrepository.com/artifact/androidx.compose/compose-bom
 # https://developer.android.com/develop/ui/compose/bom/bom-mapping
 androidx-compose-bom = "2026.12.00"
-androidx-compose-activity = "1.13.0"
+androidx-compose-activity = "1.13.1"
 androidx-compose-constraintlayout = "1.1.2"
 androidx-compose-ui-text-google-fonts = "1.13.1"
 androidx-compose-material3-adaptive = "1.5.0"
@@ -93,11 +93,11 @@ androidx-test-uiautomator = "2.4.1"
 
 # --- Kotlin / KotlinX ---
 kotlin = "2.5.0" # 必须同时修改对应的 ksp 版本
-google-ksp = "2.3.15"
+google-ksp = "2.3.16"
 # https://github.com/google/ksp/releases/
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.13.0"
-kotlinx-datetime = "0.8.0"
+kotlinx-datetime = "0.9.0"
 kotlinx-atomicfu = "0.33.0"
 kotlinx-io = "0.9.3"
 
@@ -105,7 +105,7 @@ kotlinx-io = "0.9.3"
 google-auto-service-anno = "1.1.1"
 google-material = "1.14.0"
 google-hilt = "2.61" # Hilt Gradle 插件版本，与 hilt-android 对齐
-google-protobuf = "4.37.0"
+google-protobuf = "4.37.1"
 google-accompanist-drawablepainter = "0.37.3"
 google-accompanist-permissions = "0.37.3"
 google-accompanist-flowlayout = "0.36.0"
@@ -122,13 +122,13 @@ mediapipe-vision = "1.0.0"
 mlkit-segmentation = "16.0.0-beta6"
 
 # --- 网络 / DI / 动画 ---
-squareup-poe = "2.4.0"
+squareup-poe = "2.5.0"
 okhttp-bom = "5.5.1"
 retrofit = "3.0.0"
 retrofit-kotlinx-serialization-converter = "1.0.0"
 koin-bom = "4.2.2"
 # https://ktor.io/docs/client-dependencies.html
-ktor = "3.6.2"
+ktor = "3.6.3"
 lottie = "6.7.1"
 lottie-compose = "6.7.1"
 tomlj = "2.2.0"
